@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sultan Ahmed — Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f6;--surface:#ffffff;--ink:#14213d;--muted:#52607a;--line:#cfd8e3;--accent:#2f5bff;--accent-ink:#ffffff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1624;--surface:#172033;--ink:#e8edf7;--muted:#9aa8c2;--line:#2a3652;--accent:#7b9bff;--accent-ink:#0f1624;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1624;--surface:#172033;--ink:#e8edf7;--muted:#9aa8c2;--line:#2a3652;--accent:#7b9bff;--accent-ink:#0f1624;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Hind Siliguri",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+header.top strong{font:700 1.1rem "Bricolage Grotesque",sans-serif}
+nav{display:flex;gap:1.25rem;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{padding:4rem 0 5rem;border-bottom:1px solid var(--line)}
+.hero .bn{font:800 clamp(3.4rem,13vw,9.5rem)/1 "Bricolage Grotesque","Hind Siliguri",sans-serif;letter-spacing:-.03em;margin:0}
+.hero .en{font:500 clamp(1.4rem,4vw,2.4rem)/1.2 "Bricolage Grotesque",sans-serif;color:var(--muted);margin:.75rem 0 0}
+.hero p.lead{max-width:36rem;margin:2rem 0 0;font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--ink);border-color:var(--line)}
+section{padding:4rem 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font:700 2rem/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 1.5rem}
+.grid{display:grid;grid-template-columns:12rem 1fr;gap:2rem}
+.grid>h2{margin:0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem}
+.skills h3{margin:0 0 .4rem;font:700 1.05rem "Bricolage Grotesque",sans-serif}
+.skills p{margin:0;color:var(--muted)}
+.proj{display:grid;grid-template-columns:1fr auto;gap:.5rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.proj:last-child{border-bottom:1px solid var(--line)}
+.proj h3{margin:0;font:700 1.35rem "Bricolage Grotesque",sans-serif}
+.proj p{margin:.25rem 0 0;color:var(--muted);max-width:40rem}
+.proj .stack{align-self:start;color:var(--muted);font-size:.95rem;text-align:right}
+.edu{margin:0}
+.edu strong{font-family:"Bricolage Grotesque",sans-serif}
+.contact a.mail{display:inline-block;font:700 clamp(1.4rem,5vw,2.6rem)/1.2 "Bricolage Grotesque",sans-serif;text-decoration-thickness:3px;text-underline-offset:.3em;text-decoration-color:var(--accent)}
+.links{display:flex;gap:1.5rem;margin-top:1.5rem;flex-wrap:wrap}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+@media (max-width:42rem){.grid{grid-template-columns:1fr;gap:0}.grid>h2{margin-bottom:1.5rem}.proj{grid-template-columns:1fr}.proj .stack{text-align:left}nav{gap:.9rem;font-size:.95rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <strong>S. Ahmed</strong>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1 class="bn">সুলতান আহমেদ</h1>
+  <p class="en">Sultan Ahmed, software engineer</p>
+  <p class="lead">I build reliable software, from the electronics-level thinking of my EEE degree to clean, maintainable web and backend systems.</p>
+  <div class="cta">
+    <a class="btn primary" href="#work">See my work</a>
+    <a class="btn ghost" href="#contact">Get in touch</a>
+  </div>
+</div>
+
+<section id="about" class="grid">
+  <h2>About</h2>
+  <div>
+    <p>I’m a software engineer who likes turning messy problems into simple, dependable tools. I studied Electrical and Electronic Engineering at KUET, which taught me to think in systems, signals and constraints. I now apply that mindset to building and shipping software.</p>
+    <p class="edu"><strong>Education:</strong> BSc in Electrical and Electronic Engineering, Khulna University of Engineering &amp; Technology (KUET).</p>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="proj">
+    <div><h3>Inventory &amp; billing system</h3><p>A web app for small shops to track stock, issue invoices and see daily sales at a glance.</p></div>
+    <div class="stack">React, Node.js, PostgreSQL</div>
+  </div>
+  <div class="proj">
+    <div><h3>Sensor data dashboard</h3><p>Streams readings from IoT devices and shows live charts and threshold alerts.</p></div>
+    <div class="stack">Python, MQTT, Grafana</div>
+  </div>
+  <div class="proj">
+    <div><h3>Student results portal</h3><p>Lets teachers upload marks and students check results securely on any device.</p></div>
+    <div class="stack">Next.js, Prisma, Vercel</div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Languages</h3><p>JavaScript, TypeScript, Python, C/C++, SQL</p></div>
+    <div><h3>Web</h3><p>React, Next.js, Node.js, REST APIs, HTML &amp; CSS</p></div>
+    <div><h3>Data &amp; tools</h3><p>PostgreSQL, MongoDB, Git, Linux, Docker</p></div>
+    <div><h3>Hardware-aware</h3><p>Embedded basics, IoT, Arduino, circuit design</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <a class="mail" href="mailto:sultan@example.com">sultan@example.com</a>
+  <div class="links">
+    <a href="https://github.com/">GitHub</a>
+    <a href="https://www.linkedin.com/">LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Sultan Ahmed</footer>
+</div>
+</body>
+</html>
